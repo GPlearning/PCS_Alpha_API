@@ -1,0 +1,10 @@
+{
+  "display_name": "NVIDIA GeForce RTX 4090",
+  "architecture": "Ada Lovelace",
+  "vram_gb": 24,
+  "bus": "PCIe 4.0 x16",
+  "memory_type": "GDDR6X",
+  "shaders": 16384,
+  "tdp": 450,
+  "boost_clock": 2520
+}

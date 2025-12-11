@@ -1,0 +1,10 @@
+{
+  "display_name": "NVIDIA GeForce RTX 3070",
+  "architecture": "Ampere",
+  "vram_gb": 8,
+  "bus": "PCIe 4.0 x16",
+  "memory_type": "GDDR6",
+  "shaders": 5888,
+  "tdp": 220,
+  "boost_clock": 1725
+}

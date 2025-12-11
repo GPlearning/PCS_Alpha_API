@@ -1,0 +1,52 @@
+[
+    {
+        "name": "NVIDIA GeForce RTX 3060",
+        "vram_gb": 12,
+        "architecture": "Ampere",
+        "tdp": 170,
+        "memory_type": "GDDR6",
+        "bus": "PCIe 4.0 x16",
+        "shaders": 3584,
+        "boost_clock": 1777
+    },
+    {
+        "name": "NVIDIA GeForce RTX 3060 Ti",
+        "vram_gb": 8,
+        "architecture": "Ampere",
+        "tdp": 200,
+        "memory_type": "GDDR6",
+        "bus": "PCIe 4.0 x16",
+        "shaders": 4864,
+        "boost_clock": 1665
+    },
+    {
+        "name": "NVIDIA GeForce RTX 3070",
+        "vram_gb": 8,
+        "architecture": "Ampere",
+        "tdp": 220,
+        "memory_type": "GDDR6",
+        "bus": "PCIe 4.0 x16",
+        "shaders": 5888,
+        "boost_clock": 1725
+    },
+    {
+        "name": "NVIDIA GeForce RTX 3080",
+        "vram_gb": 10,
+        "architecture": "Ampere",
+        "tdp": 320,
+        "memory_type": "GDDR6X",
+        "bus": "PCIe 4.0 x16",
+        "shaders": 8704,
+        "boost_clock": 1710
+    },
+    {
+        "name": "NVIDIA GeForce RTX 4090",
+        "vram_gb": 24,
+        "architecture": "Ada Lovelace",
+        "tdp": 450,
+        "memory_type": "GDDR6X",
+        "bus": "PCIe 4.0 x16",
+        "shaders": 16384,
+        "boost_clock": 2520
+    }
+]

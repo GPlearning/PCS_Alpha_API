@@ -1,0 +1,12 @@
+[
+    {
+        "name": "AMD Radeon RX 6600",
+        "vram_gb": 8,
+        "architecture": "RDNA2",
+        "tdp": 132,
+        "memory_type": "GDDR6",
+        "bus": "PCIe 4.0 x8",
+        "shaders": 1792,
+        "boost_clock": 2491
+    }
+]

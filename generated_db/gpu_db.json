@@ -1,0 +1,62 @@
+{
+  "rx 6600": {
+    "display_name": "AMD Radeon RX 6600",
+    "architecture": "RDNA2",
+    "vram_gb": 8,
+    "bus": "PCIe 4.0 x8",
+    "memory_type": "GDDR6",
+    "shaders": 1792,
+    "tdp": 132,
+    "boost_clock": 2491
+  },
+  "rtx 3060": {
+    "display_name": "NVIDIA GeForce RTX 3060",
+    "architecture": "Ampere",
+    "vram_gb": 12,
+    "bus": "PCIe 4.0 x16",
+    "memory_type": "GDDR6",
+    "shaders": 3584,
+    "tdp": 170,
+    "boost_clock": 1777
+  },
+  "rtx 3060 ti": {
+    "display_name": "NVIDIA GeForce RTX 3060 Ti",
+    "architecture": "Ampere",
+    "vram_gb": 8,
+    "bus": "PCIe 4.0 x16",
+    "memory_type": "GDDR6",
+    "shaders": 4864,
+    "tdp": 200,
+    "boost_clock": 1665
+  },
+  "rtx 3070": {
+    "display_name": "NVIDIA GeForce RTX 3070",
+    "architecture": "Ampere",
+    "vram_gb": 8,
+    "bus": "PCIe 4.0 x16",
+    "memory_type": "GDDR6",
+    "shaders": 5888,
+    "tdp": 220,
+    "boost_clock": 1725
+  },
+  "rtx 3080": {
+    "display_name": "NVIDIA GeForce RTX 3080",
+    "architecture": "Ampere",
+    "vram_gb": 10,
+    "bus": "PCIe 4.0 x16",
+    "memory_type": "GDDR6X",
+    "shaders": 8704,
+    "tdp": 320,
+    "boost_clock": 1710
+  },
+  "rtx 4090": {
+    "display_name": "NVIDIA GeForce RTX 4090",
+    "architecture": "Ada Lovelace",
+    "vram_gb": 24,
+    "bus": "PCIe 4.0 x16",
+    "memory_type": "GDDR6X",
+    "shaders": 16384,
+    "tdp": 450,
+    "boost_clock": 2520
+  }
+}

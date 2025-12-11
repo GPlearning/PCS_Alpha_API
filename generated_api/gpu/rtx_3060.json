@@ -1,0 +1,10 @@
+{
+  "display_name": "NVIDIA GeForce RTX 3060",
+  "architecture": "Ampere",
+  "vram_gb": 12,
+  "bus": "PCIe 4.0 x16",
+  "memory_type": "GDDR6",
+  "shaders": 3584,
+  "tdp": 170,
+  "boost_clock": 1777
+}
